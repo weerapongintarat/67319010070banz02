@@ -4,7 +4,7 @@ require_login();
 $stmt = $pdo->prepare('SELECT c.*, p.price, p.seller_id FROM cart c JOIN products p ON p.id = c.product_id WHERE c.user_id = ?');
 $stmt->execute([$_SESSION['user_id']]);
 $items = $stmt->fetchAll();
-if(!$items){ header('Location: /67319010070/cart.php'); exit; }
+if(!$items){ header('Location: /67319010099/cart.php'); exit; }
 $total = 0; foreach($items as $it){ $total += $it['price'] * $it['quantity']; }
 if($_SERVER['REQUEST_METHOD'] === 'POST'){
     $pdo->beginTransaction();
@@ -17,7 +17,7 @@ if($_SERVER['REQUEST_METHOD'] === 'POST'){
         $stmt = $pdo->prepare('DELETE FROM cart WHERE user_id = ?');
         $stmt->execute([$_SESSION['user_id']]);
         $pdo->commit();
-        header('Location: /67319010070/orders.php');
+        header('Location: /67319010099/orders.php');
         exit;
     } catch(Exception $e){ $pdo->rollBack(); die('Checkout failed: ' . $e->getMessage()); }
 }

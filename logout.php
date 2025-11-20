@@ -1,1 +1,1 @@
-<?php require 'inc/functions.php'; session_destroy(); header('Location: /67319010070/'); exit; ?>
+<?php require 'inc/functions.php'; session_destroy(); header('Location: /67319010099/'); exit; ?>

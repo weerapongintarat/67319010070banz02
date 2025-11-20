@@ -13,7 +13,7 @@ if($_SERVER['REQUEST_METHOD'] === 'POST'){
     $published = isset($_POST['published']) ? 1 : 0;
     $stmt = $pdo->prepare('INSERT INTO products (seller_id,title,description,price,stock,image,published) VALUES (?,?,?,?,?,?,?)');
     $stmt->execute([$seller['id'],$title,$desc,$price,$stock,$image,$published]);
-    header('Location: /67319010070/seller/dashboard.php');
+    header('Location: /67319010099/seller/dashboard.php');
     exit;
 }
 require __DIR__ . '/../inc/header.php';

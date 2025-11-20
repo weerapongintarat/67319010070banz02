@@ -8,5 +8,5 @@ function current_user(){
     $stmt->execute([$_SESSION['user_id']]);
     return $stmt->fetch();
 }
-function require_login(){ if(!is_logged_in()){ header('Location: /67319010070/login.php'); exit; } }
+function require_login(){ if(!is_logged_in()){ header('Location: /67319010099/login.php'); exit; } }
 function esc($s){ return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); }

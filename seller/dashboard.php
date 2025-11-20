@@ -9,7 +9,7 @@ $stmt = $pdo->prepare('SELECT * FROM products WHERE seller_id = ?'); $stmt->exec
 require __DIR__ . '/../inc/header.php';
 ?>
 <h1 class="text-2xl font-bold mb-4">Seller Dashboard - <?= esc($seller['shop_name']) ?></h1>
-<a href="/67319010070/seller/add_product.php" class="px-3 py-1 bg-red-700 text-white rounded">เพิ่มสินค้า</a>
+<a href="/67319010099/seller/add_product.php" class="px-3 py-1 bg-red-700 text-white rounded">เพิ่มสินค้า</a>
 <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
 <?php foreach($products as $p): ?>
   <div class="bg-white p-4 rounded shadow">

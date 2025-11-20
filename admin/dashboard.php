@@ -12,13 +12,13 @@ $stmt = $pdo->prepare('SELECT p.*, s.shop_name FROM products p JOIN sellers s ON
 <?php foreach($pending as $p): ?>
   <div class="bg-white p-3 rounded shadow mb-2 flex justify-between">
     <div><?= esc($p['shop_name']) ?> (<?= esc($p['email']) ?>)</div>
-    <div><a href="/67319010070/admin/approve_seller.php?id=<?= $p['id'] ?>" class="px-2 py-1 bg-red-700 text-white rounded">อนุมัติ</a></div>
+    <div><a href="/67319010099/admin/approve_seller.php?id=<?= $p['id'] ?>" class="px-2 py-1 bg-red-700 text-white rounded">อนุมัติ</a></div>
   </div>
 <?php endforeach; ?>
 <h2 class="text-lg font-semibold mt-4">สินค้าทั้งหมด</h2>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
 <?php foreach($products as $p): ?>
-  <div class="bg-white p-3 rounded shadow"><div class="flex justify-between"><div class="font-semibold"><?= esc($p['title']) ?></div><div><a href="/67319010070/admin/edit_product.php?id=<?= $p['id'] ?>">แก้ไข</a></div></div></div>
+  <div class="bg-white p-3 rounded shadow"><div class="flex justify-between"><div class="font-semibold"><?= esc($p['title']) ?></div><div><a href="/67319010099/admin/edit_product.php?id=<?= $p['id'] ?>">แก้ไข</a></div></div></div>
 <?php endforeach; ?>
 </div>
 <?php require __DIR__ . '/../inc/footer.php'; ?>

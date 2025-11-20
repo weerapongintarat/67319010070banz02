@@ -1,6 +1,6 @@
 -- Schema for ohmza
-CREATE DATABASE IF NOT EXISTS `banz_db` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE `banz_db`;
+CREATE DATABASE IF NOT EXISTS `chon_db` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE `chon_db`;
 
 CREATE TABLE IF NOT EXISTS `users` (
   `id` INT AUTO_INCREMENT PRIMARY KEY,

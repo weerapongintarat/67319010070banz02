@@ -15,21 +15,21 @@ $user = current_user();
 <body class="bg-gray-50 min-h-screen">
 <header class="maroon p-4">
   <div class="container mx-auto flex justify-between items-center">
-    <a href="/67319010070/" class="text-xl font-bold"> banz ophone</a>
+    <a href="/67319010099/" class="text-xl font-bold"> chon thephone</a>
     <nav class="space-x-4">
-      <a href="/67319010070/">หน้าแรก</a>
+      <a href="/67319010099/">หน้าแรก</a>
       <?php if(!$user): ?>
-        <a href="/67319010070/register.php">สมัครสมาชิก</a>
-        <a href="/67319010070/login.php">เข้าสู่ระบบ</a>
+        <a href="/67319010099/register.php">สมัครสมาชิก</a>
+        <a href="/67319010099/login.php">เข้าสู่ระบบ</a>
       <?php else: ?>
         <?php if($user['role'] === 'seller'): ?>
-          <a href="/67319010070/seller/dashboard.php">Seller Dashboard</a>
+          <a href="/67319010099/seller/dashboard.php">Seller Dashboard</a>
         <?php endif; ?>
         <?php if($user['role'] === 'admin'): ?>
-          <a href="/67319010070/admin/dashboard.php">Admin Dashboard</a>
+          <a href="/67319010099/admin/dashboard.php">Admin Dashboard</a>
         <?php endif; ?>
-        <a href="/67319010070/cart.php">ตะกร้า</a>
-        <a href="/67319010070/logout.php">ออก (<?php echo esc($user['name']); ?>)</a>
+        <a href="/67319010099/cart.php">ตะกร้า</a>
+        <a href="/67319010099/logout.php">ออก (<?php echo esc($user['name']); ?>)</a>
       <?php endif; ?>
     </nav>
   </div>

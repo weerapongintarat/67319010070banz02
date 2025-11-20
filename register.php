@@ -18,7 +18,7 @@ if($_SERVER['REQUEST_METHOD'] === 'POST'){
                 $stmt2 = $pdo->prepare('INSERT INTO sellers (user_id,shop_name,approved) VALUES (?,?,0)');
                 $stmt2->execute([$user_id, $name . ' shop']);
             }
-            header('Location: /67319010070/login.php');
+            header('Location: /67319010099/login.php');
             exit;
         } catch (Exception $e){
             $errors[] = 'ไม่สามารถลงทะเบียน: ' . $e->getMessage();

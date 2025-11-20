@@ -14,7 +14,7 @@ if($_SERVER['REQUEST_METHOD'] === 'POST'){
         if(password_verify($password, $u['password'])){
             session_regenerate_id(true);
             $_SESSION['user_id'] = $u['id'];
-            header('Location: /67319010070/index.php/');
+            header('Location: /67319010099/index.php/');
             exit;
         } else {
             $errors[] = 'รหัสผ่านไม่ถูกต้อง';
